@@ -1,5 +1,3 @@
-# dadybaba-privacy
-Politique de confidentialité de Dadybaba
 <!DOCTYPE html>
 <html lang="fr">
 <head>
